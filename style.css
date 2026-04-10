@@ -122,7 +122,8 @@ background-color:#26263A;
 #nauka{
   position: absolute;
   top: 900px;
-  right: 0px;
+  right: 350px;
+  z-index: 2;
   background-color: #F3D8AD;
   width: 500px;
   height: 500px;
@@ -146,7 +147,7 @@ background-color:#26263A;
    color: white;
    position: absolute;
    top: 1600px;
-   right: 0;
+   right: 300px;
    padding: 20px 60px;
 }
 
@@ -184,15 +185,15 @@ background-color:#26263A;
 /* stars */
 
 #star1{
-  rotate: 30deg;
+  rotate: 30deg; 
   position: absolute;
   width: 200px;
   top: 1500px;
-  right: 10px;
+  right: 40px;
 }
 #star2{
   position: absolute;
-  rotate: -30deg;
+  transform: rotate(90deg);
   width: 250px;
   top: 900px;
   left: 2px;
