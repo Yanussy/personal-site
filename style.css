@@ -1,0 +1,246 @@
+/* global */
+
+*{
+  margin: 0;
+  padding: 0;
+}
+
+body{
+  background: linear-gradient(to bottom,#EDB5D6,#4C4D6E );
+  text-transform: uppercase;
+  font-family: "Amatic SC", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+
+}
+#hightGiverIndex{
+  height: 3500px;
+}
+/* navigation menu */
+nav{
+  position: fixed;
+  height: 60px;
+  width: 100%;
+  display: flex;
+  justify-content: space-around;
+  font-size: 48px;
+  background-color: #26263A;
+  z-index: 3;
+  filter: drop-shadow(0px 8px 5px rgba(0,0,0,0.5) );
+}
+
+nav a.active {
+  background-color: #4C4D6E;
+}
+
+/* general */
+
+.button{
+ border-radius: 10px;
+ font-size: 64px;
+ padding: 20px 90px;
+ height: 100px;
+ text-decoration: none;
+}
+h2{
+  letter-spacing: 31%;
+  font-weight: bold;
+  text-decoration: underline;
+  font-size: 96px;
+  color: #4C4D6E;
+  padding-bottom: 40px;
+  text-align: center;
+}
+.polaroid{
+  background-color: #EAD6D6;
+  position: absolute;
+  filter: drop-shadow(5px 5px 10px rgba(0,0,0,0.5) );
+  padding: 20px 20px 100px 20px;
+}
+.subtext{
+  font-family: "Alumni Sans SC", sans-serif;
+  font-style: normal;
+  font-size: 48px;
+  line-height: 80%;
+  text-align: center;
+  color: #4C4D6E;
+}
+
+/* hero section */
+
+#hero{
+  width: 100%;
+  position: relative;
+  margin: 0;
+  filter: drop-shadow(0px 8px 20px rgba(0,0,0,0.5) );
+}
+#navPlaceholder{
+height: 60px;
+background-color:#26263A;
+}
+#galaxy{
+  width: 100%;
+  position: absolute;
+  z-index: -1;
+  left: 0px;
+  top: 0px;
+}
+#quote{
+  width: 75%;
+  float: right;
+  color: white;
+  margin: 100px 70px 90px 30px;
+  text-align: right;
+  font-weight: bold;
+}
+#bigQuote{
+  font-size: 96px;
+ }
+#smallQuote{
+  font-size: 48px;
+  padding-right: 150px;
+ }
+#button1{
+ background-color: #EDB5D6;
+ color: #4C4D6E;
+ float: right;
+ margin-top: 100px;
+}
+
+#portrait{
+ filter: none;
+ position: absolute;
+ border-radius: 100%;
+ border: 10px solid #EDB5D6;
+ left: 10px;
+ top: 180px;
+ width: 637px;
+}
+
+/* science section */
+
+#nauka{
+  position: absolute;
+  top: 900px;
+  right: 0px;
+  background-color: #F3D8AD;
+  width: 500px;
+  height: 500px;
+  text-align: center;
+  filter: drop-shadow(5px 5px 10px rgba(0,0,0,0.5) );
+} 
+#calcImg{
+  width: 660px;
+}
+#polaroid1{
+  top: 1200px;
+  right: 350px;
+}
+#polaroidContainer{
+  width: 1000px;
+  margin: auto;
+  position: relative;
+}
+#button2{
+   background-color: #4C4D6E;;
+   color: white;
+   position: absolute;
+   top: 1600px;
+   right: 0;
+   padding: 20px 60px;
+}
+
+/* art section */
+
+#emptyContainer{
+  height: 2000px;
+}
+#art1{
+  width: 100%;
+  padding: 10px 0px;
+}
+#art2{
+  width: 520px;
+}
+#polaroid2{
+  margin-top: 250px;
+  right: 30px;
+}
+#art3{
+  position: absolute;
+  filter: drop-shadow(5px 5px 10px rgba(0,0,0,0.5) );
+  width: 300px;
+  right: 500px;
+  margin-top: 630px;
+}
+#button3{
+  background-color: #B56899;
+  color: white;
+  margin-top: 600px;
+  position: absolute;
+  margin-left: 10%;
+}
+
+/* stars */
+
+#star1{
+  rotate: 30deg;
+  position: absolute;
+  width: 200px;
+  top: 1500px;
+  right: 10px;
+}
+#star2{
+  position: absolute;
+  rotate: -30deg;
+  width: 250px;
+  top: 900px;
+  left: 2px;
+}
+#canvas1{
+  width: window.width;
+  height: window.height;
+}
+#emptyContainer2{
+  height: 850px;
+  position: relative;
+}
+footer{
+  background-color: #26263A;
+  width: 100%;
+  height: 400px;
+  position: relative;
+  padding-top: 100px;
+  filter: drop-shadow(0px -8px 20px rgba(0,0,0,0.5) );
+ }
+.footerLogo{
+ margin: 0px 20px 50px 200px ;
+ height: 60px; 
+}
+footer p{
+  font-size: 40px;
+  font-weight: bold;
+  color: white;
+}
+.footerContainer {
+  display: flex;
+  justify-content: flex-start;
+} 
+#rightFloatDiv{
+  float: right;
+  margin-right: 200px;
+}
+#links{
+  font-size: 48px;
+  padding-bottom: 50px;
+  text-align: center;
+}
+footer a{
+   font-size: 40px;
+  font-weight: bold;
+  color: white;
+  text-decoration: none;
+}
+#footerContainer1{
+  margin-top: 110px;
+}
