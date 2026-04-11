@@ -22,15 +22,32 @@ nav{
   height: 60px;
   width: 100%;
   display: flex;
-  justify-content: space-around;
+  justify-content: space-between;
   font-size: 48px;
   background-color: #26263A;
   z-index: 3;
+  text-align: center;
   filter: drop-shadow(0px 8px 5px rgba(0,0,0,0.5) );
 }
-
+nav a {
+  width: 25%;
+  font-family: "Alumni Sans SC", sans-serif;
+  text-decoration: none;
+}
 nav a.active {
-  background-color: #4C4D6E;
+  background-color: #4b3051;
+}
+#homeLink{
+  color:#B56899;
+}
+#meLink{
+  color:#EDB5D6;
+}
+#scienceLink{
+  color:#F3D8AD;
+}
+#artLink{
+  color:#B56899;
 }
 
 /* general */
