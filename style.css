@@ -1,20 +1,15 @@
 /* global */
-
+/* SHARED CSS */
 *{
   margin: 0;
   padding: 0;
 }
-
 body{
   background: linear-gradient(to bottom,#EDB5D6,#4C4D6E );
   text-transform: uppercase;
   font-family: "Amatic SC", sans-serif;
   font-weight: 400;
   font-style: normal;
-
-}
-#hightGiverIndex{
-  height: 3500px;
 }
 /* navigation menu */
 nav{
@@ -48,6 +43,46 @@ nav a.active {
 }
 #artLink{
   color:#B56899;
+}
+/* footer */
+footer{
+  background-color: #26263A;
+  width: 100%;
+  height: 400px;
+  position: relative;
+  padding-top: 100px;
+  filter: drop-shadow(0px -8px 20px rgba(0,0,0,0.5) );
+ }
+.footerLogo{
+ margin: 0px 20px 50px 200px ;
+ height: 60px; 
+}
+footer p{
+  font-size: 40px;
+  font-weight: bold;
+  color: white;
+}
+.footerContainer {
+  display: flex;
+  justify-content: flex-start;
+} 
+#rightFloatDiv{
+  float: right;
+  margin-right: 200px;
+}
+#links{
+  font-size: 48px;
+  padding-bottom: 50px;
+  text-align: center;
+}
+footer a{
+   font-size: 40px;
+  font-weight: bold;
+  color: white;
+  text-decoration: none;
+}
+#footerContainer1{
+  margin-top: 110px;
 }
 
 /* general */
@@ -83,8 +118,12 @@ h2{
   color: #4C4D6E;
 }
 
-/* hero section */
+/* STYLE FOR HOME PAGE */
 
+#hightGiverIndex{
+  height: 3500px;
+}
+/* hero section */
 #hero{
   width: 100%;
   position: relative;
@@ -199,7 +238,7 @@ background-color:#26263A;
   margin-left: 10%;
 }
 
-/* stars */
+/* extras index.html */
 
 #star1{
   rotate: 30deg; 
@@ -223,42 +262,38 @@ background-color:#26263A;
   height: 850px;
   position: relative;
 }
-footer{
-  background-color: #26263A;
+/* STYLE FOR SCIENCE PAGE */
+#heroScience{
   width: 100%;
-  height: 400px;
   position: relative;
-  padding-top: 100px;
-  filter: drop-shadow(0px -8px 20px rgba(0,0,0,0.5) );
- }
-.footerLogo{
- margin: 0px 20px 50px 200px ;
- height: 60px; 
+  margin: 0;
+  filter: drop-shadow(0px 8px 20px rgba(0,0,0,0.5) );
+  filter: hue-rotate(0.842rad);
 }
-footer p{
-  font-size: 40px;
-  font-weight: bold;
-  color: white;
+#heightGiverScience{
+  height: 2000px;
 }
-.footerContainer {
-  display: flex;
-  justify-content: flex-start;
-} 
-#rightFloatDiv{
-  float: right;
-  margin-right: 200px;
-}
-#links{
-  font-size: 48px;
-  padding-bottom: 50px;
+
+#polaroidScience1{
+  margin-top: 100px;;
   text-align: center;
 }
-footer a{
-   font-size: 40px;
-  font-weight: bold;
+h1{
+  font-size: 150px;
   color: white;
-  text-decoration: none;
+  text-align: center;
+  margin-top: 150px;
+  font-weight: bold;
 }
-#footerContainer1{
-  margin-top: 110px;
+#smallQuoteScience{
+  font-size: 64px;
+  color: white;
+  margin-top: 120px;
+  margin-bottom: 70px;
+  font-weight: bold;
+  text-align: center;
+}
+#centering{
+  display: flex;
+  justify-content: center;
 }
