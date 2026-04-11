@@ -182,13 +182,13 @@ background-color:#26263A;
 }
 #polaroid2{
   margin-top: 250px;
-  right: 30px;
+  right: 10%;
 }
 #art3{
   position: absolute;
   filter: drop-shadow(5px 5px 10px rgba(0,0,0,0.5) );
   width: 300px;
-  right: 500px;
+  right: 30%;
   margin-top: 630px;
 }
 #button3{
