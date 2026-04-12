@@ -124,7 +124,7 @@ h2{
   height: 3500px;
 }
 /* hero section */
-#hero{
+.hero{
   width: 100%;
   position: relative;
   margin: 0;
@@ -225,7 +225,7 @@ background-color:#26263A;
 }
 #art3{
   position: absolute;
-  filter: drop-shadow(5px 5px 10px rgba(0,0,0,0.5) );
+  filter: drop-shadow(5px 5px 10px rgba(0,0,0,0.5));
   width: 300px;
   right: 30%;
   margin-top: 630px;
@@ -264,14 +264,13 @@ background-color:#26263A;
 }
 /* STYLE FOR SCIENCE PAGE */
 #heroScience{
-  width: 100%;
-  position: relative;
-  margin: 0;
-  filter: drop-shadow(0px 8px 20px rgba(0,0,0,0.5) );
-  filter: hue-rotate(0.842rad);
+  height: 700px;
+  background: url(./science/nauka.jpg);
+  filter: drop-shadow(0px 8px 20px rgba(0,0,0,0.5)) hue-rotate(0.842rad);
+  /* filter: hue-rotate(0.842rad);  */
 }
 #heightGiverScience{
-  height: 2000px;
+  height: 2500px;
 }
 
 #polaroidScience1{
@@ -296,4 +295,34 @@ h1{
 #centering{
   display: flex;
   justify-content: center;
+}
+#goals{
+  font-size: 48px;
+  margin: 50px 250px 200px 250px;;
+  text-align: center;
+}
+#cautionSign{
+  position: relative;
+  margin-left: 60%;
+}
+#cautionLogo{
+  position: absolute;
+  width: 200px;
+  margin-top:270px;
+  margin-left: 270px;
+  filter: drop-shadow(5px 5px 10px rgba(0,0,0,0.5));
+  z-index: 2;
+}
+#cautionLabel{
+  background-color: #F3D8AD;
+  width: 350px;
+  height: 300px;
+  position: absolute;
+  z-index: 1;
+  padding: 50px 20px 30px 20px;
+  filter: drop-shadow(5px 5px 10px rgba(0,0,0,0.5));
+  margin-top: 50px;
+}
+#emptyContainerScience{
+  height: 1300px;
 }
