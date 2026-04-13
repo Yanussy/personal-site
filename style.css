@@ -1,5 +1,6 @@
 /* global */
 /* SHARED CSS */
+
 *{
   margin: 0;
   padding: 0;
@@ -11,7 +12,9 @@ body{
   font-weight: 400;
   font-style: normal;
 }
+
 /* navigation menu */
+
 nav{
   position: fixed;
   height: 60px;
@@ -94,6 +97,14 @@ footer a{
  height: 100px;
  text-decoration: none;
 }
+h1{
+  font-size: 150px;
+  color: white;
+  text-align: center;
+  margin-top: 150px;
+  font-weight: bold;
+}
+
 h2{
   letter-spacing: 31%;
   font-weight: bold;
@@ -117,19 +128,21 @@ h2{
   text-align: center;
   color: #4C4D6E;
 }
-
-/* STYLE FOR HOME PAGE */
-
-#hightGiverIndex{
-  height: 3500px;
-}
-/* hero section */
 .hero{
   width: 100%;
   position: relative;
   margin: 0;
   filter: drop-shadow(0px 8px 20px rgba(0,0,0,0.5) );
 }
+
+/* STYLE FOR HOME PAGE */
+
+#hightGiverIndex{
+  height: 3500px;
+}
+
+/* hero section */
+
 #navPlaceholder{
 height: 60px;
 background-color:#26263A;
@@ -261,7 +274,9 @@ background-color:#26263A;
   height: 850px;
   position: relative;
 }
+
 /* STYLE FOR SCIENCE PAGE */
+
 #heroScience{
   height: 700px;
   background: url(./science/nauka.jpg);
@@ -275,13 +290,6 @@ background-color:#26263A;
 #polaroidScience1{
   margin-top: 100px;;
   text-align: center;
-}
-h1{
-  font-size: 150px;
-  color: white;
-  text-align: center;
-  margin-top: 150px;
-  font-weight: bold;
 }
 #smallQuoteScience{
   font-size: 64px;
@@ -312,7 +320,7 @@ h1{
   filter: drop-shadow(5px 5px 10px rgba(0,0,0,0.5));
   z-index: 2;
 }
-#cautionLcontent: ""; abel{
+#cautionLabel{
   background-color: #F3D8AD;
   width: 350px;
   height: 300px;
@@ -325,7 +333,9 @@ h1{
 #emptyContainerScience{
   height: 1300px;
 }
+
 /* STYLE FOR ART PAGE */
+
 #heightGiverArt{
   height: 10000px;
 }
